@@ -83,4 +83,5 @@ set_perm /data/adb/service.d/android_optimizer.sh 0 0 0755
 
 # Clear Dalvik-cache
 find /data/dalvik-cache -type f -delete
+find /data/misc/apexdata/com.android.art/dalvik-cache -type f -delete
 find /data/app/*/*/oat -type f -delete
