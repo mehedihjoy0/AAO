@@ -48,8 +48,8 @@ clear_app_caches() {
 #--------------------------------------------------
 clean_system_temp() {
     echo "[3/8] Cleaning system temp at $(TIMESTAMP)"
-    rm -rf /cache/* /data/local/tmp/* /data/cache/*
-    
+    shopt -s extglob dotglob nullglob
+    rm -rf /cache/!(recovery) /data/local/tmp/* /data/cache/*
 }
 
 #--------------------------------------------------
